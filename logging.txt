@@ -1,0 +1,6 @@
+Human: no you can exit
+AI: Alright, feel free to reach out if you need anything in the future. Have a great day!
+Human: okay
+AI: Take care! If you ever have questions or need assistance, don't hesitate to reach out. Goodbye!
+Human: what was the first question i asked?
+AI: You asked, "no you can exit." If you have any other questions or need further clarification, feel free to ask!
